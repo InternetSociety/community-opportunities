@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<!-- DATA_FINGERPRINT:57a7685a139f61ddbbd21b56bcddd9e3 -->
+<!-- DATA_FINGERPRINT:244232f6d2c608f670c5d159ec8a8079 -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>Internet Society Events</title>
@@ -9,6 +9,26 @@
         <lastBuildDate>Mon, 01 Jan 2024 00:00:00 GMT</lastBuildDate>
         <atom:link href="https://opportunities.internetsociety.org/community-events/data/events.rss" rel="self" type="application/rss+xml" />
         <item>
+                    <title>From Enigma to Chat Control: Why Encryption Is Everyone’s Business</title>
+                    <link>https://us06web.zoom.us/meeting/register/u4bJ6m6jTTKJsTD1zSfzXA</link>
+                    <description>Join the Internet Society India Mumbai Chapter for an expert discussion on encryption, privacy, security, and digital rights, from its historical evolution to current policy debates such as Chat Control.</description>
+                    <pubDate>Mon, 30 Nov 2026 14:46:40 GMT</pubDate>
+                    <guid isPermaLink="false">ac54fc1d2a6a86cf29f48011f3d6ef35</guid>
+                    <category>Event</category>
+                    <category>Webinar</category>
+                    <category>Asia Pacific</category>
+                </item>
+<item>
+                    <title>Last-mile DPI: Architecting Universal Accessibility for the Next 100 Million Users</title>
+                    <link>https://forms.gle/qEidBmPbHdzy3zdJA</link>
+                    <description>As part of the IIGF 2026 preparatory process, the Internet Society India Mumbai Chapter will bring together experts to explore how accessibility by design, AI-enabled inclusion, and stronger implementation can make India’s Digital Public Infrastructure more inclusive.</description>
+                    <pubDate>Fri, 20 Nov 2026 11:45:43 GMT</pubDate>
+                    <guid isPermaLink="false">5b5890e9de166b80ac42f079a2ebd2ed</guid>
+                    <category>Event</category>
+                    <category>Workshop</category>
+                    <category>Asia Pacific</category>
+                </item>
+<item>
                     <title>From Enigma to Chat Control: Why Encryption Is Everyone’s Business</title>
                     <link>https://us06web.zoom.us/meeting/register/OrkP8wZNSI-xDShuaX8jAA</link>
                     <description>Marking Global Encryption Day 2026, the Internet Society India Mumbai Chapter presents “From Enigma to Chat Control: Why Encryption Is Everyone’s Business,” an online talk with Jean F. Quéralt, Founder and CEO of The IO Foundation, followed by a moderated discussion and audience Q&amp;A. Free Registration.</description>

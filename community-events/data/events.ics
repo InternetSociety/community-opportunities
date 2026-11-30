@@ -975,4 +975,28 @@ URL:https://us06web.zoom.us/meeting/register/OrkP8wZNSI-xDShuaX8jAA
 DTSTART;TZID=IST:20261021T180000
 DTEND;TZID=IST:20261021T190000
 END:VEVENT
+BEGIN:VEVENT
+UID:0fa26fda-b66d-59bb-8ea0-94041959cd46
+DTSTAMP:20240101T000000Z
+SUMMARY:Last-mile DPI: Architecting Universal Accessibility for the Next 100 Mil
+ lion Users
+DESCRIPTION:As part of the IIGF 2026 preparatory process\, the Internet Society Indi
+ a Mumbai Chapter will bring together experts to explore how accessibilit
+ y by design\, AI-enabled inclusion\, and stronger implementation can mak
+ e India’s Digital Public Infrastructure more inclusive.
+URL:https://forms.gle/qEidBmPbHdzy3zdJA
+DTSTART;TZID=IST:20261125T153000
+DTEND;TZID=IST:20261125T163000
+END:VEVENT
+BEGIN:VEVENT
+UID:2f5d6e2f-dd0a-5809-b630-64d7c74a71dc
+DTSTAMP:20240101T000000Z
+SUMMARY:From Enigma to Chat Control: Why Encryption Is Everyone’s Business
+DESCRIPTION:Join the Internet Society India Mumbai Chapter for an expert discussion 
+ on encryption\, privacy\, security\, and digital rights\, from its histo
+ rical evolution to current policy debates such as Chat Control.
+URL:https://us06web.zoom.us/meeting/register/u4bJ6m6jTTKJsTD1zSfzXA
+DTSTART;TZID=IST:20261205T180000
+DTEND;TZID=IST:20261205T190000
+END:VEVENT
 END:VCALENDAR
