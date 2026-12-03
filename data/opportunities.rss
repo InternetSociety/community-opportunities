@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<!-- DATA_FINGERPRINT:e8db76d868e7014f7bafcd168de1cbf3 -->
+<!-- DATA_FINGERPRINT:89ccf73c4ebb81a7861a967b714731c2 -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>Internet Society Opportunities</title>
@@ -9,16 +9,6 @@
         <lastBuildDate>Mon, 01 Jan 2024 00:00:00 GMT</lastBuildDate>
         <atom:link href="https://opportunities.internetsociety.org/data/opportunities.rss" rel="self" type="application/rss+xml" />
         <item>
-                    <title>Chapter Grants Information Session (10:00 UTC)</title>
-                    <link>https://isoc.zoom.us/meeting/register/rYq92w3-QQmTRm1pPsloQQ</link>
-                    <description>Join the Internet Society Foundation team to explore relevant information regarding their grants and how Chapters can get engaged.</description>
-                    <pubDate>Thu, 12 Nov 2026 14:10:23 GMT</pubDate>
-                    <guid isPermaLink="false">0302ed13c75d358aae138f99c1698c3a</guid>
-                    <category>Opportunity</category>
-                    <category>Urgent: Upcoming Deadlines</category>
-                    <category>Global</category>
-                </item>
-<item>
                     <title>Regional Working Groups</title>
                     <link>https://www.internetsociety.org/community/news/join-a-regional-working-group/</link>
                     <description>Our Regional Working Groups are community‑led spaces, facilitated by a community expert. Internet Society members and staff discuss and collaborate on Internet policy and advocacy connected to four key themes: Safer Internet, Connectivity, Open Internet, Internet Governance. These groups enable you to get directly involved with the issues that matter most to you. You can also connect with peers across your region, exchange knowledge, and contribute to practical outputs such as policy briefs, consultations, research, and community events.</description>

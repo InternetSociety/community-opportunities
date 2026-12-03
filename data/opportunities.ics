@@ -51,14 +51,4 @@ DTSTAMP:20240101T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20261231
 END:VEVENT
-BEGIN:VEVENT
-UID:0717aee5-4e5f-5f4a-8586-089c25ea81a7
-SUMMARY:Chapter Grants Information Session (10:00 UTC)
-DESCRIPTION:Join the Internet Society Foundation team to explore relevant informatio
- n regarding their grants and how Chapters can get engaged.
-URL:https://isoc.zoom.us/meeting/register/rYq92w3-QQmTRm1pPsloQQ
-DTSTAMP:20240101T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261202
-END:VEVENT
 END:VCALENDAR
