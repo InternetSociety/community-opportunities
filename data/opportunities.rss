@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<!-- DATA_FINGERPRINT:89ccf73c4ebb81a7861a967b714731c2 -->
+<!-- DATA_FINGERPRINT:59afdf1322773a3a1a5c735d8bde3e45 -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>Internet Society Opportunities</title>
@@ -9,46 +9,6 @@
         <lastBuildDate>Mon, 01 Jan 2024 00:00:00 GMT</lastBuildDate>
         <atom:link href="https://opportunities.internetsociety.org/data/opportunities.rss" rel="self" type="application/rss+xml" />
         <item>
-                    <title>Regional Working Groups</title>
-                    <link>https://www.internetsociety.org/community/news/join-a-regional-working-group/</link>
-                    <description>Our Regional Working Groups are community‑led spaces, facilitated by a community expert. Internet Society members and staff discuss and collaborate on Internet policy and advocacy connected to four key themes: Safer Internet, Connectivity, Open Internet, Internet Governance. These groups enable you to get directly involved with the issues that matter most to you. You can also connect with peers across your region, exchange knowledge, and contribute to practical outputs such as policy briefs, consultations, research, and community events.</description>
-                    <pubDate>Mon, 13 Apr 2026 11:28:42 GMT</pubDate>
-                    <guid isPermaLink="false">129b3ef5f7a929e6865307bd8d8f6cb9</guid>
-                    <category>Opportunity</category>
-                    <category>Ongoing Opportunities</category>
-                    <category>Global</category>
-                </item>
-<item>
-                    <title>Learning@ Internet Society</title>
-                    <link>https://www.internetsociety.org/learning/</link>
-                    <description>Our courses provide you with practical technical skills designed and delivered by Internet experts. You will gain knowledge and skills on how the Internet works, how it is governed, and how to keep the Internet and its users safe and secure.</description>
-                    <pubDate>Wed, 25 Feb 2026 11:33:37 GMT</pubDate>
-                    <guid isPermaLink="false">eb98e82c4aed76525fff6e0eb8886b52</guid>
-                    <category>Opportunity</category>
-                    <category>Ongoing Opportunities</category>
-                    <category>Global</category>
-                </item>
-<item>
-                    <title>ISOC Chapter Management Essentials</title>
-                    <link>https://www.internetsociety.org/learning/chapter-management-essentials/</link>
-                    <description>This course helps you learn what it takes to successfully run an Internet Society chapter.</description>
-                    <pubDate>Wed, 25 Feb 2026 11:28:07 GMT</pubDate>
-                    <guid isPermaLink="false">5cd166c886f3c41fe3930656062f95dd</guid>
-                    <category>Opportunity</category>
-                    <category>Ongoing Opportunities</category>
-                    <category>Global</category>
-                </item>
-<item>
-                    <title>Grant Application and Project Implementation Guidance</title>
-                    <link>https://www.internetsociety.org/learning/foundation-grant-application-project-implementation/</link>
-                    <description>This course is designed for those interested in applying for grants through the Internet Society Foundation.</description>
-                    <pubDate>Wed, 25 Feb 2026 11:28:07 GMT</pubDate>
-                    <guid isPermaLink="false">3a2c9912647aec66bf533576389269c2</guid>
-                    <category>Opportunity</category>
-                    <category>Ongoing Opportunities</category>
-                    <category>Global</category>
-                </item>
-<item>
                     <title>Join the Global Encryption Coalition</title>
                     <link>https://www.globalencryption.org/join/</link>
                     <description>Some governments and organizations are pushing to weaken encryption, which would create a dangerous precedent that compromises the security of billions of people worldwide. Actions in one country that undermine encryption threaten all of us.
